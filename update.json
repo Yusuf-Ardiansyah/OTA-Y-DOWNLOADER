@@ -4,11 +4,16 @@
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
   "fileSize": 1416932,
   "sizeFormatted": "1.35 MB",
+  "sha256": "9796bc6010bbad36d419f4ad42271888f8245d94bef39bdd7ebe695c40597709",
+  "crcManifest": "0x602B2D51",
+  "crcResources": "0x44E553AD",
   "changelog": [
     "[+] Size (1.35 MB) Super Lite",
     "[+] Turbo 32-Line Downloader",
     "[+] MP4 HD & MP3 192kbps",
     "[+] YouTube, TikTok & WA",
-    "[+] CoreSystem + Auto OTA"
+    "[+] CoreSystem + Auto OTA",
+    "[+] Built-in Mini Player",
+    "[+] Anti-Mod & Zero Ads"
   ]
 }
