@@ -1,0 +1,17 @@
+{
+  "versionName": "1.0.1",
+  "versionCode": 3,
+  "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
+  "fileSize": 1416932,
+  "sizeFormatted": "1.35 MB",
+  "sha256": "7bd5dc1ea23fcf1ff716cbe582e89e2ed5ee606fba1f2b60de1a336134e9ba9a",
+  "crcManifest": "0x2CED7898",
+  "crcResources": "0x44E553AD",
+  "changelog": [
+    "[+] Rilis Perdana CoreSystem + OTA Update",
+    "[+] Size (1.35 MB)",
+    "[+] CoreSystem Security",
+    "[+] Auto OTA Update",
+    "[+] MP4 HD & MP3 192kbps"
+  ]
+}
