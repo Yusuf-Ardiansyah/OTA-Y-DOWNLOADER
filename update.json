@@ -1,14 +1,15 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 10,
+  "versionName": "1.0.7",
+  "versionCode": 11,
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
-  "fileSize": 1421556,
-  "sizeFormatted": "1.36 MB",
-  "sha256": "8a3de457f724b1826b68d3ad6bce963610ac2c1ce0d2dffebc47cf0afbba8b0a",
-  "crcManifest": "0x61037640",
+  "fileSize": 1417892,
+  "sizeFormatted": "1.35 MB",
+  "sha256": "fdaf57f343f949dde93e31b3725662aff585aa77f44fadd3f7fa18026a2ba21e",
+  "crcManifest": "0xD10749F4",
   "crcResources": "0x44E553AD",
   "changelog_id": [
-    "[+] Ukuran (1.36 MB) Ringan",
+    "[+] Turbo MP3 Convert + Clean Code",
+    "[+] Ukuran (1.35 MB) Ringan",
     "[+] Unduhan Turbo 32-Jalur",
     "[+] MP4 HD & MP3 192kbps",
     "[+] YouTube, TikTok & WA",
@@ -17,7 +18,8 @@
     "[+] Cover Art & Tanpa Iklan"
   ],
   "changelog": [
-    "[+] Size (1.36 MB) Super Lite",
+    "[+] Turbo MP3 Convert + Clean Code",
+    "[+] Size (1.35 MB) Super Lite",
     "[+] Turbo 32-Line Downloader",
     "[+] MP4 HD & MP3 192kbps",
     "[+] YouTube, TikTok & WA",
