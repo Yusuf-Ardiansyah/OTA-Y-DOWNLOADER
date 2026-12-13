@@ -1,19 +1,28 @@
 {
-  "versionName": "1.0.3",
-  "versionCode": 5,
+  "versionName": "1.0.4",
+  "versionCode": 8,
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
-  "fileSize": 1416632,
-  "sizeFormatted": "1.35 MB",
-  "sha256": "bc54283a75390e4299f4b9b9952856ebf2f375ae1f0d1b3ab441433b15422920",
-  "crcManifest": "0xD02F12E5",
+  "fileSize": 1421320,
+  "sizeFormatted": "1.36 MB",
+  "sha256": "3bffc6a725dcecfb7279f0d973c7c1afa1f55ee9ca4fa72658e5cc262c35d711",
+  "crcManifest": "0xDA7A0F69",
   "crcResources": "0x44E553AD",
+  "changelog_id": [
+    "[+] Ukuran (1.36 MB) Ringan",
+    "[+] Unduhan Turbo 32-Jalur",
+    "[+] MP4 HD & MP3 192kbps",
+    "[+] YouTube, TikTok & WA",
+    "[+] Unduh di Latar Belakang",
+    "[+] Pemutar Mini Bawaan",
+    "[+] Cover Art & Tanpa Iklan"
+  ],
   "changelog": [
-    "[+] Size (1.35 MB) Super Lite",
+    "[+] Size (1.36 MB) Super Lite",
     "[+] Turbo 32-Line Downloader",
     "[+] MP4 HD & MP3 192kbps",
     "[+] YouTube, TikTok & WA",
-    "[+] CoreSystem + Auto OTA",
+    "[+] Background Download Mode",
     "[+] Built-in Mini Player",
-    "[+] Anti-Mod & Zero Ads"
+    "[+] Auto Cover Art & Clean UI"
   ]
 }
