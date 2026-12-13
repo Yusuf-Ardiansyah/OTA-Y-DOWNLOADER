@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 8,
+  "versionName": "1.0.6",
+  "versionCode": 10,
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
-  "fileSize": 1421320,
+  "fileSize": 1421556,
   "sizeFormatted": "1.36 MB",
-  "sha256": "3bffc6a725dcecfb7279f0d973c7c1afa1f55ee9ca4fa72658e5cc262c35d711",
-  "crcManifest": "0xDA7A0F69",
+  "sha256": "8a3de457f724b1826b68d3ad6bce963610ac2c1ce0d2dffebc47cf0afbba8b0a",
+  "crcManifest": "0x61037640",
   "crcResources": "0x44E553AD",
   "changelog_id": [
     "[+] Ukuran (1.36 MB) Ringan",
