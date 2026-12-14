@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 12,
+  "versionName": "1.0.9",
+  "versionCode": 13,
   "apkUrl": "https://raw.githubusercontent.com/Yusuf-Ardiansyah/OTA-Y-DOWNLOADER/main/Y-Downloader.apk",
-  "fileSize": 33947753,
+  "fileSize": 33951169,
   "sizeFormatted": "32.38 MB",
-  "sha256": "ed8591bfb096c70a6b803ec135bc57dc8e85681ea14df489fa3dadb6978a4fe4",
-  "crcManifest": "0xFB597E38",
-  "crcResources": "0xC41A987C",
+  "sha256": "9365a6c0db36d930ac244a64fa7ced8218842cd5238768ad56200c8e631363e8",
+  "crcManifest": "0xAD575DA9",
+  "crcResources": "0x84F33412",
   "changelog_id": [
     "[+] Ukuran (32.38 MB) Ringan",
     "[+] Unduhan Turbo 32-Jalur",
